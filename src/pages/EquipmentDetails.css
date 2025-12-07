@@ -1,0 +1,262 @@
+.equipment-container {
+  padding: 40px;
+  color: white;
+}
+
+.equipment-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.add-equipment-btn {
+  background: #3498db;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.add-form {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 14px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  margin-bottom: 20px;
+}
+
+.add-form h2 {
+  margin-bottom: 15px;
+}
+
+.add-form input, .add-form textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.add-form textarea {
+  height: 60px;
+  resize: vertical;
+}
+
+.add-form button {
+  background: #27ae60;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.equipment-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 14px;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.equipment-table th, .equipment-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  max-height: 600px;
+}
+
+.equipment-table th {
+  background: rgba(255, 255, 255, 0.1);
+  font-weight: bold;
+}
+
+.equipment-table td input, .equipment-table td textarea {
+  width: 100%;
+  padding: 6px;
+  border: none;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.equipment-table td textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.table-image {
+  width: 150px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.edit-btn {
+  background: #3498db;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-right: 5px;
+}
+
+.save-btn {
+  background: #27ae60;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-right: 5px;
+}
+
+.cancel-btn {
+  background: #95a5a6;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-right: 5px;
+}
+
+.delete-btn {
+  background: #c0392b;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .equipment-container {
+    padding: 30px 15px;
+  }
+
+  .equipment-container h1 {
+    font-size: 1.8rem;
+  }
+
+  .add-equipment-btn {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+
+  .add-form {
+    padding: 15px;
+  }
+
+  .add-form h2 {
+    font-size: 1.3rem;
+  }
+
+  .add-form input,
+  .add-form textarea {
+    padding: 6px;
+    font-size: 0.9rem;
+  }
+
+  .add-form button {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+
+  .equipment-table {
+    font-size: 0.9rem;
+  }
+
+  .equipment-table th,
+  .equipment-table td {
+    padding: 8px;
+  }
+
+  .table-image {
+    width: 120px;
+    height: 150px;
+  }
+
+  .edit-btn,
+  .save-btn,
+  .cancel-btn,
+  .delete-btn {
+    padding: 4px 8px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .equipment-container {
+    padding: 20px 10px;
+  }
+
+  .equipment-container h1 {
+    font-size: 1.5rem;
+  }
+
+  .add-equipment-btn {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+
+  .add-form {
+    padding: 12px;
+  }
+
+  .add-form h2 {
+    font-size: 1.1rem;
+  }
+
+  .add-form input,
+  .add-form textarea {
+    padding: 5px;
+    font-size: 0.8rem;
+  }
+
+  .add-form button {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+
+  .equipment-table {
+    overflow-x: auto;
+    display: block;
+    white-space: nowrap;
+    font-size: 0.8rem;
+  }
+
+  .equipment-table th,
+  .equipment-table td {
+    padding: 6px;
+    min-width: 100px;
+  }
+
+  .table-image {
+    width: 100px;
+    height: 120px;
+  }
+
+  .edit-btn,
+  .save-btn,
+  .cancel-btn,
+  .delete-btn {
+    padding: 3px 6px;
+    font-size: 0.7rem;
+  }
+}

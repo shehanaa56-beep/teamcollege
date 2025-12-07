@@ -1,0 +1,182 @@
+/* Background full page */
+.reports-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #0f1025, #275a47);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Center Card */
+.reports-card {
+  width: 100%;
+  max-width: 650px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  color: #fff;
+}
+
+/* Heading */
+.reports-card h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #ffffff;
+}
+
+/* Label */
+.report-label {
+  font-size: 15px;
+  margin-bottom: 6px;
+  display: block;
+  font-weight: 600;
+  color: #e6e6e6;
+}
+
+/* Input + Textarea */
+.report-input,
+.report-textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: 1px solid #3b3b52;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 15px;
+  margin-bottom: 18px;
+  outline: none;
+  transition: 0.25s;
+}
+
+.report-input::placeholder,
+.report-textarea::placeholder {
+  color: #d6d6d6;
+}
+
+.report-input:focus,
+.report-textarea:focus {
+  border-color: #66e0c2;
+  box-shadow: 0 0 8px rgba(102, 224, 194, 0.5);
+}
+
+/* Submit Button */
+.report-btn.submit {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+  background: #28a745;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.report-btn.submit:hover {
+  background: #1e7e34;
+}
+
+/* Button section */
+.report-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+/* Buttons */
+.report-btn.pdf,
+.report-btn.excel {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.report-btn.pdf {
+  background: #2980ff;
+  color: white;
+}
+
+.report-btn.pdf:hover {
+  background: #1664d4;
+}
+
+.report-btn.excel {
+  background: #29cc74;
+  color: white;
+}
+
+.report-btn.excel:hover {
+  background: #1ea05b;
+}
+
+/* Submitted Card */
+.submitted-card {
+  margin-top: 30px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: #fff;
+}
+
+.submitted-card h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.submitted-card p {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .reports-page {
+    padding: 30px 15px;
+  }
+
+  .reports-card {
+    padding: 25px;
+    max-width: 600px;
+  }
+
+  .reports-card h1 {
+    font-size: 24px;
+  }
+
+  .report-input,
+  .report-textarea {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  .report-btn.submit,
+  .report-btn.pdf,
+  .report-btn.excel {
+    padding: 10px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .reports-card {
+    padding: 20px;
+  }
+
+  .report-buttons {
+    flex-direction: column;
+  }
+}

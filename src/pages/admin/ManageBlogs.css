@@ -1,0 +1,74 @@
+.blog-form-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.blog-form {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 2rem;
+  width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(15px);
+  color: #fff;
+}
+
+.blog-title-input,
+.blog-content-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  resize: none;
+}
+
+.blog-title-input::placeholder,
+.blog-content-input::placeholder {
+  color: #ccc;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+.publish-btn,
+.cancel-btn {
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.publish-btn {
+  background: rgba(0, 200, 255, 0.4);
+  border: 1px solid rgba(0, 200, 255, 0.6);
+  color: #fff;
+}
+
+.publish-btn:hover {
+  background: rgba(0, 200, 255, 0.6);
+}
+
+.cancel-btn {
+  background: rgba(255, 50, 50, 0.35);
+  border: 1px solid rgba(255, 50, 50, 0.6);
+  color: #fff;
+}
+
+.cancel-btn:hover {
+  background: rgba(255, 50, 50, 0.55);
+}
